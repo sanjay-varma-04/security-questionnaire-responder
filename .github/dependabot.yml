@@ -1,0 +1,26 @@
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7 # don't propose releases younger than a week (supply-chain safety)
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+  - package-ecosystem: docker
+    directory: /infra/containers
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+  - package-ecosystem: terraform
+    directories: ["/infra/cloud/aws", "/infra/cloud/azure", "/infra/cloud/gcp"]
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7

@@ -1,0 +1,2 @@
+repo_url      = "https://github.com/<your-user>/security-questionnaire-responder.git"
+allowed_cidrs = ["<your-public-ip>/32"]

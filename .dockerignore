@@ -1,0 +1,5 @@
+*
+!requirements.txt
+!app/
+app/data_engineering/questionnaires/
+**/__pycache__

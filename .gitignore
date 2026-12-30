@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+# Runtime data: answer logs, agent memory + tickets, benchmark results
+.runtime/
+# Written by infra/devops/deploy.sh: which color (blue/green) is live
+infra/containers/nginx/active.conf
+# Terraform state and secrets
+.terraform/
+.terraform.lock.hcl
+*.tfstate*
+terraform.tfvars

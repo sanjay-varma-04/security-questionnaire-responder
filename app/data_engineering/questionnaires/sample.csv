@@ -1,0 +1,26 @@
+id,question,expected_source
+1,"Is customer data encrypted at rest? If so, what algorithm is used?",encryption_policy.md > Encryption at Rest
+2,"What version of TLS do you use for data in transit?",encryption_policy.md > Encryption in Transit
+3,"How are encryption keys managed and how often are they rotated?",encryption_policy.md > Key Management
+4,"Do you require multi-factor authentication for employees?",access_control.md > Authentication
+5,"How often do you review user access to production systems?",access_control.md > Access Reviews
+6,"How quickly is access removed when an employee leaves the company?",access_control.md > Employee Offboarding
+7,"Do you perform annual penetration testing by a third party?",security_policy.md > Penetration Testing
+8,"What is your patching timeline for critical vulnerabilities?",security_policy.md > Vulnerability Management
+9,"Do employees receive security awareness training?",security_policy.md > Security Awareness Training
+10,"Do you have a documented incident response plan?",security_policy.md > Incident Response
+11,"How soon will you notify customers of a security breach affecting their data?",security_policy.md > Incident Response
+12,"Are backups encrypted and how long are they retained?",encryption_policy.md > Backups
+13,"How are user passwords stored?",encryption_policy.md > Password Storage
+14,"Is code peer reviewed before being deployed to production?",security_policy.md > Secure Development
+15,"How long are security logs retained?",access_control.md > Logging and Monitoring
+16,"Do customers have the option to use SAML single sign-on?",access_control.md > Customer Account Security
+17,"Who is responsible for your information security program?",security_policy.md > Security Program Ownership
+18,"Do you assess the security of your third-party vendors?",security_policy.md > Vendor Risk Management
+19,"Are you ISO 27001 certified?",
+20,"In which countries are your data centers located?",
+21,"Do you carry cyber liability insurance? If so what is the coverage amount?",
+22,"Do you have a SOC 2 Type II report?",
+23,"Do you run a public bug bounty program?",
+24,"What is your Recovery Time Objective (RTO)?",
+25,"Do you perform background checks on new employees?",
